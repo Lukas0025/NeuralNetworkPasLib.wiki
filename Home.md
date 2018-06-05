@@ -18,7 +18,7 @@ here you will find documentation of the output functions offered by the library.
 
 **Variable:**
 
-[synapticWeights](VAR:-synapticWeights)
+[synapticWeights](../VAR:-synapticWeights)
 
 **Constants:**
 
