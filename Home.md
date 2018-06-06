@@ -35,7 +35,7 @@ It's the number of different facts you want to decide whether they are true or n
 **types:**
 
 ```
-inputArray = array [0 .. numOfinputs] of integer;
+inputArray = array [0 .. numOfinputs] of double;
 outputArray = array [0 .. numOfoutupts] of double;
 synapticArray = Array [0 .. numOfoutupts, 0 .. numOfinputs] of double;
 ```
